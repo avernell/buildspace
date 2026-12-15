@@ -38,3 +38,13 @@ Reproduction: `benchmarks/validate.py` intentionally checks the exact historical
 binary hash for full runs. `--quick` is a plumbing check for a different binary,
 not a performance benchmark. See `benchmarks/README.md`. Public CI only runs
 functional tests and package smoke checks; it is not a controlled benchmark.
+
+
+## Remote candidate validation
+
+GitHub Actions validation #2 completed successfully on Ubuntu
+22.04 and 24.04: 8 Rust tests, 9 Python protocol tests,
+14 integration scenarios and package smoke checks per environment.
+
+These functional checks do not extend the historical benchmark
+claims to the distribution binary.

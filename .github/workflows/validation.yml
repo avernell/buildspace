@@ -29,3 +29,13 @@ jobs:
           mkdir "$RUNNER_TEMP/buildspace-unpack"
           tar -xzf dist/buildspace-*-linux-x86_64.tar.gz -C "$RUNNER_TEMP/buildspace-unpack"
           "$RUNNER_TEMP"/buildspace-unpack/buildspace-*/buildspace --version
+
+      - name: Upload validated package
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: buildspace-${{ matrix.os }}
+          path: |
+            dist/*.tar.gz
+            dist/SHA256SUMS
+          if-no-files-found: error
+          retention-days: 14

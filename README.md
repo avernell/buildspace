@@ -2,7 +2,7 @@
 
 Observe peak filesystem space pressure while a command runs.
 
-**Release candidate preparation — not yet released.** Linux, x86-64 first.
+**BuildSpace v0.1.0** — Linux x86-64.
 
 BuildSpace wraps a noninteractive command and periodically samples the available
 capacity of selected filesystem views using `fstatvfs`. It reports the lowest
@@ -59,8 +59,7 @@ python3 tests/smoke.py target/release/buildspace
 python3 tests/integration.py target/release/buildspace /tmp/buildspace-new-report.json
 ```
 
-Choose a fresh report filename. CI is prepared, not yet executed. The historical
+Choose a fresh report filename. Validation covers Arch Linux, Ubuntu 22.04 and Ubuntu 24.04. The historical
 benchmark is not a binary compatibility or performance guarantee.
 
-Proposed license: Apache-2.0 (pending publication approval). Binary archives include dependency license inventories and upstream notices; review these before distribution. No published
-binary, crates.io package, or AUR package is claimed.
+License: Apache-2.0. Binary archives include dependency license inventories and upstream notices; review these before distribution. Binary distribution is via GitHub Releases. No crates.io or AUR package is currently provided.

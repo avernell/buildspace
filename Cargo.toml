@@ -1,6 +1,9 @@
 [package]
 name = "buildspace"
-version = "0.1.0-dev.1"
+version = "0.1.0"
+license = "Apache-2.0"
+description = "Observe peak filesystem space pressure."
+repository = "https://github.com/avernell/buildspace"
 edition = "2021"
 publish = false
 
