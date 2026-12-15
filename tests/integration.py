@@ -150,7 +150,9 @@ raise SystemExit(p.wait())
             while not ready.exists() and p.poll() is None and time.monotonic()<end:time.sleep(.01)
             assert ready.exists(),'descendant not ready'
             p.terminate();p.communicate(timeout=5)
-            assert seen.read_text()==str(signal.SIGTERM) and p.returncode==0
+            received = int(seen.read_text())
+            assert received == int(signal.SIGTERM), received
+            assert p.returncode == 0, p.returncode
             check_report(r)
         finally:
             if p.poll() is None:
