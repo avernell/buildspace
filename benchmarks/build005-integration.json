@@ -1,0 +1,101 @@
+{
+  "summary": {
+    "pass": 14,
+    "fail": 0,
+    "skip": 0
+  },
+  "cases": [
+    {
+      "name": "inherited stdin stdout stderr",
+      "status": "pass",
+      "details": {},
+      "duration_s": 0.0359
+    },
+    {
+      "name": "ordered and duplicate views",
+      "status": "pass",
+      "details": {
+        "views": 3
+      },
+      "duration_s": 0.1627
+    },
+    {
+      "name": "16 view limit",
+      "status": "pass",
+      "details": {},
+      "duration_s": 0.0196
+    },
+    {
+      "name": "preflight prevents command and overwrite",
+      "status": "pass",
+      "details": {},
+      "duration_s": 0.037
+    },
+    {
+      "name": "launch status 126 and 127",
+      "status": "pass",
+      "details": {},
+      "duration_s": 0.0142
+    },
+    {
+      "name": "preserves child exit codes",
+      "status": "pass",
+      "details": {},
+      "duration_s": 0.3267
+    },
+    {
+      "name": "byte-safe argv and path rejection",
+      "status": "pass",
+      "details": {},
+      "duration_s": 0.0421
+    },
+    {
+      "name": "short command endpoint-only report",
+      "status": "pass",
+      "details": {},
+      "duration_s": 0.0086
+    },
+    {
+      "name": "broken stderr preserves status",
+      "status": "pass",
+      "details": {},
+      "duration_s": 0.0884
+    },
+    {
+      "name": "controlled temporary allocation observation",
+      "status": "pass",
+      "details": {
+        "file_allocated_bytes": 16777216,
+        "observed_peak_drop_bytes": 16777216,
+        "observed_final_drop_bytes": 0,
+        "max_gap_ns": 12720777,
+        "detected_90_percent": true
+      },
+      "duration_s": 0.4507
+    },
+    {
+      "name": "forward SIGINT",
+      "status": "pass",
+      "details": {},
+      "duration_s": 0.0454
+    },
+    {
+      "name": "forward SIGTERM",
+      "status": "pass",
+      "details": {},
+      "duration_s": 0.0468
+    },
+    {
+      "name": "forward SIGHUP",
+      "status": "pass",
+      "details": {},
+      "duration_s": 0.0613
+    },
+    {
+      "name": "signal reaches descendant while leader lives",
+      "status": "pass",
+      "details": {},
+      "duration_s": 0.1602
+    }
+  ]
+}

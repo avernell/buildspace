@@ -1,0 +1,12 @@
+[
+  {"name":"no_change","baseline":1000,"periodic":[1000,1000],"final":1000,"expected":{"minimum":1000,"peak":0,"final_drop":0,"rebound":0,"partial":false}},
+  {"name":"temporary_drop","baseline":1000,"periodic":[800,600,850],"final":900,"expected":{"minimum":600,"peak":400,"final_drop":100,"rebound":300,"partial":false}},
+  {"name":"net_free","baseline":1000,"periodic":[800,1200],"final":1300,"expected":{"minimum":800,"peak":200,"final_drop":-300,"rebound":500,"partial":false}},
+  {"name":"only_free","baseline":1000,"periodic":[1100],"final":1200,"expected":{"minimum":1000,"peak":0,"final_drop":-200,"rebound":200,"partial":false}},
+  {"name":"final_is_minimum","baseline":1000,"periodic":[900,800],"final":500,"expected":{"minimum":500,"peak":500,"final_drop":500,"rebound":0,"partial":false}},
+  {"name":"partial_periodic","baseline":1000,"periodic":[null,700,900],"final":850,"expected":{"minimum":700,"peak":300,"final_drop":150,"rebound":150,"partial":true}},
+  {"name":"missing_final","baseline":1000,"periodic":[700,900],"final":null,"expected":{"minimum":700,"peak":300,"final_drop":null,"rebound":null,"partial":true}},
+  {"name":"short_command","baseline":1000,"periodic":[],"final":990,"expected":{"minimum":990,"peak":10,"final_drop":10,"rebound":0,"partial":false}},
+  {"name":"unsigned_boundary","baseline":18446744073709551615,"periodic":[0],"final":18446744073709551615,"expected":{"minimum":0,"peak":18446744073709551615,"final_drop":0,"rebound":18446744073709551615,"partial":false}},
+  {"name":"signed_boundary","baseline":0,"periodic":[],"final":18446744073709551615,"expected":{"minimum":0,"peak":0,"final_drop":-18446744073709551615,"rebound":18446744073709551615,"partial":false}}
+]

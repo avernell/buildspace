@@ -1,0 +1,10 @@
+[package]
+name = "buildspace"
+version = "0.1.0-dev.1"
+edition = "2021"
+publish = false
+
+[dependencies]
+libc = "=0.2.172"
+serde = { version = "=1.0.219", features = ["derive"] }
+serde_json = { version = "=1.0.140", features = ["arbitrary_precision"] }
